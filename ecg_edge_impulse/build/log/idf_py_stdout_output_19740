@@ -1,0 +1,171 @@
+Command: ninja all
+[1/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ambiq/debug_log.cpp.obj
+[2/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/alif/ei_classifier_porting.cpp.obj
+[3/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/alif/debug_log.cpp.obj
+[4/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ambiq/ei_classifier_porting.cpp.obj
+[5/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/dsp/image/processing.cpp.obj
+[6/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/android/ei_classifier_porting.cpp.obj
+[7/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/arduino/debug_log.cpp.obj
+[8/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/brickml/debug_log.cpp.obj
+[9/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/clib/debug_log.cpp.obj
+[10/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ceva-npn/ei_classifier_porting.cpp.obj
+[11/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/brickml/ei_classifier_porting.cpp.obj
+[12/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/arduino/ei_classifier_porting.cpp.obj
+[13/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/clib/ei_classifier_porting.cpp.obj
+[14/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ceva-npn/debug_log.cpp.obj
+[15/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax-we2/debug_log.cpp.obj
+[16/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/iar/debug_log.cpp.obj
+[17/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax-we2/ei_classifier_porting.cpp.obj
+[18/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/debug_log.cpp.obj
+[19/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax/debug_log.cpp.obj
+[20/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/mingw32/debug_log.cpp.obj
+[21/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/mbed/ei_classifier_porting.cpp.obj
+[22/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/iar/ei_classifier_porting.cpp.obj
+[23/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax/ei_classifier_porting.cpp.obj
+[24/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/mbed/debug_log.cpp.obj
+[25/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/mingw32/ei_classifier_porting.cpp.obj
+[26/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/infineon-psoc62/debug_log.cpp.obj
+[27/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/infineon-psoc62/ei_classifier_porting.cpp.obj
+[28/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/dsp/kissfft/kiss_fftr.cpp.obj
+[29/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp.obj
+[30/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ei_classifier_porting.cpp.obj
+[31/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/open-cmsis/ei_classifier_porting.cpp.obj
+[32/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/open-cmsis/debug_log.cpp.obj
+[33/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/posix/debug_log.cpp.obj
+[34/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/raspberry/ei_classifier_porting.cpp.obj
+[35/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/renesas-ra/ei_classifier_porting.cpp.obj
+[36/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/posix/ei_classifier_porting.cpp.obj
+[37/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/particle/ei_classifier_porting.cpp.obj
+[38/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/seeed-vision-ai/ei_classifier_porting.cpp.obj
+[39/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/renesas-ra/debug_log.cpp.obj
+[40/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/seeed-vision-ai/debug_log.cpp.obj
+[41/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/silabs/ei_classifier_porting.cpp.obj
+[42/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/silabs/debug_log.cpp.obj
+[43/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/particle/debug_log.cpp.obj
+[44/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/stm32-cubeai/debug_log.cpp.obj
+[45/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/sony/ei_classifier_porting.cpp.obj
+[46/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/sony/debug_log.cpp.obj
+[47/67] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D C:\esp\ecg_edge_impulse\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/esp/v5.5.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/esp/ecg_edge_impulse/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5550 bytes. 0x2ab0 bytes (33%) free.
+[48/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/stm32-cubeai/ei_classifier_porting.cpp.obj
+[49/67] No install step for 'bootloader'
+[50/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/synaptics/debug_log.cpp.obj
+[51/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/synaptics/ei_classifier_porting.cpp.obj
+[52/67] Completed 'bootloader'
+[53/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ti/debug_log.cpp.obj
+[54/67] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax-we2/ethosu_driver.c.obj
+[55/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/zephyr/debug_log.cpp.obj
+[56/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ti/ei_classifier_porting.cpp.obj
+[57/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/zephyr/ei_classifier_porting.cpp.obj
+[58/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_time.cc.obj
+[59/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/dsp/memory.cpp.obj
+[60/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc:28:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/specfun.h:43,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/cmath:3898,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/math.h:36,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc:16:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc: In function 'TfLiteStatus tflite::ops::micro::rfft2d::Prepare(TfLiteContext*, TfLiteNode*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc:92:18: warning: unused variable 'fft_length_data' [-Wunused-variable]
+   92 |   const int32_t* fft_length_data = GetTensorData<int32_t>(fft_length);
+      |                  ^~~~~~~~~~~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc: In function 'TfLiteRegistration tflite::Register_RFFT2D()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/rfft2d.cc:204:24: warning: missing initializer for member 'TfLiteRegistration::registration_external' [-Wmissing-field-initializers]
+  204 |           /*version=*/0};
+      |                        ^
+[61/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/tflite-model/tflite_learn_1168768_3_compiled.cpp.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_mutable_op_resolver.h:22,
+                 from C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:37:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp: At global scope:
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+  346 | };
+      | ^
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+[62/67] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/speechpy.hpp:35,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_dsp.h:40,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:41,
+                 from C:/esp/ecg_edge_impulse/main/main.cpp:5:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp: In static member function 'static int ei::speechpy::feature::mfe(ei::matrix_t*, ei::matrix_t*, ei::signal_t*, uint32_t, float, float, uint16_t, uint16_t, uint32_t, uint32_t, uint16_t)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:236:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_ixs' [-Wmissing-field-initializers]
+  236 |         stack_frames_info_t stack_frame_info = { 0 };
+      |                                                    ^
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:236:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_length' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp: In static member function 'static int ei::speechpy::feature::mfe_v3(ei::matrix_t*, ei::matrix_t*, ei::signal_t*, uint32_t, float, float, uint16_t, uint16_t, uint32_t, uint32_t, uint16_t)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:436:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_ixs' [-Wmissing-field-initializers]
+  436 |         stack_frames_info_t stack_frame_info = { 0 };
+      |                                                    ^
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:436:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_length' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp: In static member function 'static int ei::speechpy::feature::spectrogram(ei::matrix_t*, ei::signal_t*, float, float, float, uint16_t, uint16_t)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:576:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_ixs' [-Wmissing-field-initializers]
+  576 |         stack_frames_info_t stack_frame_info = { 0 };
+      |                                                    ^
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/speechpy/feature.hpp:576:52: warning: missing initializer for member 'ei::speechpy::ei_stack_frames_info::frame_length' [-Wmissing-field-initializers]
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_mutable_op_resolver.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/all_ops_resolver.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:52,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:44,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:63:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/move.h:37,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_function.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/functional:49,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:39,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_classifier_types.h:41,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_model_types.h:40,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:38:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h: In function 'int extract_tflite_eon_features(ei::signal_t*, ei::matrix_t*, void*, float)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:467:5: warning: missing initializer for member 'ei_learning_block_config_tflite_graph_t::dequantize_output' [-Wmissing-field-initializers]
+  467 |     };
+      |     ^
+[63/67] Linking C static library esp-idf\main\libmain.a
+[64/67] Generating esp-idf/esp_system/ld/sections.ld
+[65/67] Linking CXX executable ecg_edge_impulse.elf
+[66/67] Generating binary image from built executable
+esptool.py v4.13.0
+Creating esp32c6 image...
+Merged 2 ELF sections
+Successfully created esp32c6 image.
+Generated C:/esp/ecg_edge_impulse/build/ecg_edge_impulse.bin
+[67/67] C:\Windows\system32\cmd.exe /C "cd /D C:\esp\ecg_edge_impulse\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/esp/v5.5.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/esp/ecg_edge_impulse/build/partition_table/partition-table.bin C:/esp/ecg_edge_impulse/build/ecg_edge_impulse.bin"
+ecg_edge_impulse.bin binary size 0x4ccb0 bytes. Smallest app partition is 0x100000 bytes. 0xb3350 bytes (70%) free.

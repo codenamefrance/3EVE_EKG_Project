@@ -1,0 +1,2 @@
+source C:/esp/ecg_edge_impulse/build/gdbinit/symbols
+source C:/esp/ecg_edge_impulse/build/gdbinit/connect

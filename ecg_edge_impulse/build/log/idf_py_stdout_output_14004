@@ -1,0 +1,731 @@
+Command: ninja all
+[1/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/memory_planner/linear_memory_planner.cc.obj
+[2/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/memory_planner/greedy_memory_planner.cc.obj
+[3/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_error_reporter.cc.obj
+[4/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/memory_planner/non_persistent_buffer_planner_shim.cc.obj
+[5/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_log.cc.obj
+[6/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_profiler.cc.obj
+[7/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose.cc:21:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/concepts:46,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/compare:40,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/array:38,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/reference/transpose.h:18,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose.cc:15:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[8/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/zeros_like.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/zeros_like.cc:19:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/algorithm:60,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/types.h:18,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/tensor_ctypes.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/zeros_like.cc:17:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[9/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/tile.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tile.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/char_traits.h:50,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/string:42,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/kernel_util.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tile.cc:15:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[10/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/unpack.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/unpack.cc:20:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/algorithm:60,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/types.h:18,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/tensor_ctypes.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/unpack.cc:18:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[11/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_context.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[12/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/select.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/select.cc:24:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/specfun.h:43,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/cmath:3898,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/reference/select.h:18,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/select.cc:16:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[13/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.cc:26:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/algorithm:60,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/unidirectional_sequence_lstm.cc:20:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[14/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose_conv.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose_conv.cc:381:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/algorithm:60,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/internal/reference/transpose_conv.h:18,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/transpose_conv.cc:371:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[15/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/tree_ensemble_classifier.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tree_ensemble_classifier.cc:38:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_algobase.h:64,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_tree.h:63,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/map:62,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flexbuffers.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tree_ensemble_classifier.cc:36:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tree_ensemble_classifier.cc: In function 'TfLiteRegistration* tflite::Register_TreeEnsembleClassifier()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/tree_ensemble_classifier.cc:207:24: warning: missing initializer for member 'TfLiteRegistration::registration_external' [-Wmissing-field-initializers]
+  207 |           /*version=*/0};
+      |                        ^
+[16/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_time.cc.obj
+[17/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_string.cc.obj
+[18/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/topk_v2.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/topk_v2.cc:17:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/char_traits.h:50,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/string:42,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/kernel_util.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/topk_v2.cc:16:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[19/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/recording_single_arena_buffer_allocator.cc.obj
+[20/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/system_setup.cc.obj
+[21/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/var_handle.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/var_handle.cc:24:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/char_traits.h:50,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/string:42,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/kernel_util.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/var_handle.cc:23:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[22/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.cc:24:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/schema/schema_generated.h:4,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.cc:16:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.cc: In function 'TfLiteStatus tflite::BytesRequiredForTensor(const Tensor&, size_t*, size_t*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/memory_helpers.cc:107:61: warning: 'flatbuffers::uoffset_t flatbuffers::Vector<T>::Length() const [with T = long int; flatbuffers::uoffset_t = long unsigned int]' is deprecated: use size() instead [-Wdeprecated-declarations]
+  107 |     for (size_t n = 0; n < flatbuffer_tensor.shape()->Length(); ++n) {
+      |                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:22:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_vector.h:163:13: note: declared here
+  163 |   uoffset_t Length() const { return size(); }
+      |             ^~~~~~
+[23/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_allocation_info.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocation_info.h:21,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocation_info.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocation_info.h:20:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[24/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[25/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/kernels/while.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_context.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/kernel_util.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/while.cc:24:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/char_traits.h:50,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/string:42,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/kernels/kernel_util.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/kernels/while.cc:23:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[26/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_conv_esp32p4.c.obj
+[27/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/basic_math/esp_nn_mul_ansi.c.obj
+[28/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/basic_math/esp_nn_add_ansi.c.obj
+[29/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_conv_ansi.c.obj
+[30/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/activation_functions/esp_nn_relu_ansi.c.obj
+[31/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_graph.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_graph.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_graph.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_graph.cc: At global scope:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_graph.cc:30:13: warning: 'const char* tflite::{anonymous}::OpNameFromRegistration(const TfLiteRegistration*)' defined but not used [-Wunused-function]
+   30 | const char* OpNameFromRegistration(const TfLiteRegistration* registration) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+[32/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/fully_connected/esp_nn_fully_connected_ansi.c.obj
+[33/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_conv_esp32s3.c.obj
+[34/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_conv_opt.c.obj
+[35/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_depthwise_conv_opt.c.obj
+[36/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_depthwise_conv_ansi.c.obj
+[37/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/convolution/esp_nn_depthwise_conv_s8_esp32s3.c.obj
+[38/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/softmax/esp_nn_softmax_opt.c.obj
+[39/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/pooling/esp_nn_max_pool_ansi.c.obj
+[40/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/pooling/esp_nn_avg_pool_ansi.c.obj
+[41/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/ESP-NN/src/softmax/esp_nn_softmax_ansi.c.obj
+[42/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/fixed/dsps_fft2r_sc16_ansi.c.obj
+[43/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_interpreter.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_interpreter.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_interpreter.cc:15:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_interpreter.h:21:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[44/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/float/dsps_fft2r_bitrev_tables_fc32.c.obj
+[45/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/float/dsps_fft2r_fc32_ansi.c.obj
+[46/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ethos-core-driver/src/ethosu_device_u55_u65.c.obj
+[47/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ethos-core-driver/src/ethosu_driver.c.obj
+[48/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/espressif/esp-dsp/modules/fft/float/dsps_fft2r_fc32_ae32.c.obj
+[49/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ethos-core-driver/src/ethosu_pmu.c.obj
+[50/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/ethos-core-driver/src/ethosu_device_u85.c.obj
+[51/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/c/common.c.obj
+[52/73] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/porting/himax-we2/ethosu_driver.c.obj
+[53/73] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D C:\esp\ecg_edge_impulse\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/esp/v5.5.6/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/esp/ecg_edge_impulse/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5550 bytes. 0x2ab0 bytes (33%) free.
+[54/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/op_resolver_bridge.cc.obj
+[55/73] No install step for 'bootloader'
+[56/73] Completed 'bootloader'
+[57/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/schema_utils.cc.obj
+[58/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/mock_micro_graph.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/mock_micro_graph.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/mock_micro_graph.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[59/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_resource_variable.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_resource_variable.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_resource_variable.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[60/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/test_helper_custom_ops.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_mutable_op_resolver.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/all_ops_resolver.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helper_custom_ops.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helper_custom_ops.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helper_custom_ops.h:22:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[61/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/non_persistent_arena_buffer_allocator.cc.obj
+[62/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/micro_utils.cc.obj
+[63/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/persistent_arena_buffer_allocator.cc.obj
+[64/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/single_arena_buffer_allocator.cc.obj
+[65/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/recording_micro_allocator.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_conversions_bridge.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/recording_micro_allocator.h:21,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/recording_micro_allocator.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/flatbuffer_utils.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_allocator.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[66/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/tflite-model/tflite_learn_1168768_3_compiled.cpp.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_mutable_op_resolver.h:22,
+                 from C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:37:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:24:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp: At global scope:
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+  346 | };
+      | ^
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::delegate' [-Wmissing-field-initializers]
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:346:1: warning: missing initializer for member 'TfLiteNode::might_have_side_effect' [-Wmissing-field-initializers]
+[67/73] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/__/edge-impulse-sdk/tensorflow/lite/micro/test_helpers.cc.obj
+In file included from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/micro_mutable_op_resolver.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/all_ops_resolver.h:19,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helpers.h:26,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helpers.cc:16:
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h: In member function 'T* tflite::BuiltinDataAllocator::AllocatePOD()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/core/api/flatbuffer_conversions.h:46:24: warning: 'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]
+   46 |     static_assert(std::is_pod<T>::value, "Builtin data structure must be POD.");
+      |                        ^~~~~~
+In file included from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_pair.h:60,
+                 from C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/utility:69,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_base.h:48,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/fb_array.h:20,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/third_party/flatbuffers/include/flatbuffers/flatbuffers.h:22,
+                 from C:/esp/ecg_edge_impulse/edge-impulse-sdk/tensorflow/lite/micro/test_helpers.h:22:
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/type_traits:890:5: note: declared here
+  890 |     is_pod
+      |     ^~~~~~
+[68/73] Linking C static library esp-idf\main\libmain.a
+[69/73] Generating esp-idf/esp_system/ld/sections.ld
+[70/73] Building C object CMakeFiles/ecg_edge_impulse.elf.dir/project_elf_src_esp32c6.c.obj
+[71/73] Linking CXX executable ecg_edge_impulse.elf
+FAILED: ecg_edge_impulse.elf 
+C:\Windows\system32\cmd.exe /C "cd . && C:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-g++.exe @"C:/esp/ecg_edge_impulse/build/toolchain/cxxflags" @"C:/esp/ecg_edge_impulse/build/toolchain/ldflags"   -Wl,--cref -Wl,--defsym=IDF_TARGET_ESP32C6=0 -Wl,--Map=C:/esp/ecg_edge_impulse/build/ecg_edge_impulse.map -Wl,--no-warn-rwx-segments -Wl,--orphan-handling=warn -fno-lto -Wl,--gc-sections -Wl,--warn-common -T rom.api.ld -T esp32c6.peripherals.ld -T esp32c6.rom.ld -T esp32c6.rom.api.ld -T esp32c6.rom.rvfp.ld -T esp32c6.rom.wdt.ld -T esp32c6.rom.systimer.ld -T esp32c6.rom.version.ld -T esp32c6.rom.phy.ld -T esp32c6.rom.coexist.ld -T esp32c6.rom.net80211.ld -T esp32c6.rom.pp.ld -T esp32c6.rom.libc.ld -T esp32c6.rom.newlib.ld -T esp32c6.rom.newlib-normal.ld -T esp32c6.rom.heap.ld -T memory.ld -T sections.ld @CMakeFiles\ecg_edge_impulse.elf.rsp -o ecg_edge_impulse.elf && cd ."
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::~ei_matrix()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:132:(.text._ZN2ei9ei_matrixD2Ev[_ZN2ei9ei_matrixD5Ev]+0x16): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_dsp_free_func(void*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/memory.hpp:195:(.text._ZN2eiL16ei_dsp_free_funcEPvj+0x4): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `inference_tflite_setup(ei_learning_block_config_tflite_graph_t*, unsigned long long*, TfLiteTensor*, TfLiteTensor**, std::unique_ptr<void, std::function<void (void*)> >&)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:64:(.text._ZL22inference_tflite_setupP39ei_learning_block_config_tflite_graph_tPyP12TfLiteTensorPS3_RSt10unique_ptrIvSt8functionIFvPvEEE+0x14): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:71:(.text._ZL22inference_tflite_setupP39ei_learning_block_config_tflite_graph_tPyP12TfLiteTensorPS3_RSt10unique_ptrIvSt8functionIFvPvEEE+0x7a): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `(anonymous namespace)::ei_print_features(ei_feature_t*, unsigned long)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:213:(.text._ZN12_GLOBAL__N_1L17ei_print_featuresEP12ei_feature_tm+0x20): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:216:(.text._ZN12_GLOBAL__N_1L17ei_print_featuresEP12ei_feature_tm+0x34): undefined reference to `ei_printf_float(float)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:217:(.text._ZN12_GLOBAL__N_1L17ei_print_featuresEP12ei_feature_tm+0x44): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:219:(.text._ZN12_GLOBAL__N_1L17ei_print_featuresEP12ei_feature_tm+0x5e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:221:(.text._ZN12_GLOBAL__N_1L17ei_print_featuresEP12ei_feature_tm+0x88): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `(anonymous namespace)::ei_aligned_free(void*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_aligned_malloc.h:119:(.text._ZN12_GLOBAL__N_115ei_aligned_freeEPv+0xc): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `(anonymous namespace)::ei_aligned_calloc(unsigned int, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_aligned_malloc.h:81:(.text._ZN12_GLOBAL__N_117ei_aligned_callocEjj+0x1e): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `inference_tflite_run(ei_impulse const*, ei_learning_block_config_tflite_graph_t*, unsigned long long, TfLiteTensor**, unsigned char*, ei_impulse_result_t*, bool)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:119:(.text._ZL20inference_tflite_runPK10ei_impulseP39ei_learning_block_config_tflite_graph_tyPP12TfLiteTensorPhP19ei_impulse_result_tb+0x18): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:125:(.text._ZL20inference_tflite_runPK10ei_impulseP39ei_learning_block_config_tflite_graph_tyPP12TfLiteTensorPhP19ei_impulse_result_tb+0x36): undefined reference to `ei_run_impulse_check_canceled()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::filters::butterworth_lowpass(int, float, float, float const*, float*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:63:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0xa2): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:64:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0xb0): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:65:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0xbe): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:66:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0xcc): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:67:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0xda): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:68: more undefined references to `ei_calloc(unsigned int, unsigned int)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::filters::butterworth_lowpass(int, float, float, float const*, float*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:82:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0x418): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:92:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0x422): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:93:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0x42c): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:94:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0x436): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:95:(.text._ZN2ei8spectral7filtersL19butterworth_lowpassEiffPKfPfj+0x440): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:96: more undefined references to `ei_free(void*)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::filters::butterworth_highpass(int, float, float, float const*, float*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:119:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0xa2): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:120:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0xb0): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:121:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0xc0): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:122:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0xce): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:123:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0xdc): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:124: more undefined references to `ei_calloc(unsigned int, unsigned int)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::filters::butterworth_highpass(int, float, float, float const*, float*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:138:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0x418): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:148:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0x422): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:149:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0x42c): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:150:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0x436): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:151:(.text._ZN2ei8spectral7filtersL20butterworth_highpassEiffPKfPfj+0x440): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/filters.hpp:152: more undefined references to `ei_free(void*)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei9ei_matrixC2EmmPf[_ZN2ei9ei_matrixC5EmmPf]+0x32): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei5numpy9transposeEPfii[_ZN2ei5numpy9transposeEPfii]+0x1c): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processingL13subtract_meanEPNS_9ei_matrixE+0x12): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::numpy::software_rfft(float*, ei::fft_complex_t*, unsigned int, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:1801:(.text._ZN2ei5numpy13software_rfftEPfPNS_13fft_complex_tEjj[_ZN2ei5numpy13software_rfftEPfPNS_13fft_complex_tEjj]+0x2a): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::numpy::handle_fft_hw_failure(int, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:2329:(.text._ZN2ei5numpy21handle_fft_hw_failureEij[_ZN2ei5numpy21handle_fft_hw_failureEij]+0x36): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:2329:(.text._ZN2ei5numpy21handle_fft_hw_failureEij[_ZN2ei5numpy21handle_fft_hw_failureEij]+0x46): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:2325:(.text._ZN2ei5numpy21handle_fft_hw_failureEij[_ZN2ei5numpy21handle_fft_hw_failureEij]+0x60): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:2325:(.text._ZN2ei5numpy21handle_fft_hw_failureEij[_ZN2ei5numpy21handle_fft_hw_failureEij]+0x76): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei5numpy4rfftEPKfjPNS_13fft_complex_tEjj[_ZN2ei5numpy4rfftEPKfjPNS_13fft_complex_tEjj]+0x2e): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei_impulse_state_t::ei_impulse_state_t(ei_impulse const*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_model_types.h:479:(.text._ZN18ei_impulse_state_tC2EPK10ei_impulse[_ZN18ei_impulse_state_tC5EPK10ei_impulse]+0x18): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei_impulse_state_t::~ei_impulse_state_t()':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_model_types.h:520:(.text._ZN18ei_impulse_state_tD2Ev[_ZN18ei_impulse_state_tD5Ev]+0xe): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processing20spectral_power_edgesEPNS_9ei_matrixES3_S3_S3_f+0x54): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processing20spectral_power_edgesEPNS_9ei_matrixES3_S3_S3_f+0x78): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processing11periodogramEPNS_9ei_matrixES3_S3_ft+0x84): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processing11periodogramEPNS_9ei_matrixES3_S3_ft+0x15e): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::processing::periodogram(ei::ei_matrix*, ei::ei_matrix*, ei::ei_matrix*, float, unsigned short)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/processing.hpp:478:(.text._ZN2ei8spectral10processing11periodogramEPNS_9ei_matrixES3_S3_ft+0x1c4): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/processing.hpp:453:(.text._ZN2ei8spectral10processing11periodogramEPNS_9ei_matrixES3_S3_ft+0x1e6): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/processing.hpp:461:(.text._ZN2ei8spectral10processing11periodogramEPNS_9ei_matrixES3_S3_ft+0x25c): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `run_postprocessing':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/postprocessing/ei_postprocessing.h:108:(.text.run_postprocessing+0x16): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/postprocessing/ei_postprocessing.h:128:(.text.run_postprocessing+0x66): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/postprocessing/ei_postprocessing.h:136:(.text.run_postprocessing+0xaa): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/postprocessing/ei_postprocessing.h:137:(.text.run_postprocessing+0xbe): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `run_kmeans_anomaly(ei_impulse const*, ei_feature_t*, unsigned long, unsigned long*, unsigned long, ei_impulse_result_t*, void*, bool)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:184:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x22): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:186:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x34): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:195:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x72): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:207:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0xb0): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:212:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0xda): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:201:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0xf2): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:201:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0xfc): undefined reference to `ei_printf_float(float)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/anomaly.h:202:(.text._Z18run_kmeans_anomalyPK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x10c): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `fill_input_tensor_from_matrix(ei_feature_t*, ei_feature_t*, TfLiteTensor*, unsigned long*, unsigned long, unsigned int, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:109:(.text._Z29fill_input_tensor_from_matrixP12ei_feature_tS0_P12TfLiteTensorPmmjj+0x7a): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:116:(.text._Z29fill_input_tensor_from_matrixP12ei_feature_tS0_P12TfLiteTensorPmmjj+0x12c): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `fill_output_matrix_from_tensor(TfLiteTensor*, ei::ei_matrix*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:256:(.text._Z30fill_output_matrix_from_tensorP12TfLiteTensorPN2ei9ei_matrixE+0x5a): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:266:(.text._Z30fill_output_matrix_from_tensorP12TfLiteTensorPN2ei9ei_matrixE+0xac): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_helper.h:279: more undefined references to `ei_printf(char const*, ...)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `run_inference':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:194:(.text.run_inference+0x60): undefined reference to `ei_run_impulse_check_canceled()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<float>::deallocate(float*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:67:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEED2Ev[_ZNSt6vectorIfN2ei7EiAllocIfEEED5Ev]+0x16): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<int>::deallocate(int*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:67:(.text._ZNSt6vectorIiN2ei7EiAllocIiEEED2Ev[_ZNSt6vectorIiN2ei7EiAllocIiEEED5Ev]+0x16): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<ei::spectral::processing::freq_peak_t>::deallocate(ei::spectral::processing::freq_peak_t*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:67:(.text._ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEED2Ev[_ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEED5Ev]+0x16): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<float>::allocate(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:53:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE7reserveEj[_ZNSt6vectorIfN2ei7EiAllocIfEEE7reserveEj]+0x32): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::vector<float, ei::EiAlloc<float> >::reserve(unsigned int)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/vector.tcc:93:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE7reserveEj[_ZNSt6vectorIfN2ei7EiAllocIfEEE7reserveEj]+0x64): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<unsigned long>::allocate(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:53:(.text._ZNSt6vectorIbN2ei7EiAllocIbEEE13_M_initializeEj[_ZNSt6vectorIbN2ei7EiAllocIbEEE13_M_initializeEj]+0x28): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<float>::allocate(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:53:(.text._ZNSt12_Vector_baseIfN2ei7EiAllocIfEEE17_M_create_storageEj[_ZNSt12_Vector_baseIfN2ei7EiAllocIfEEE17_M_create_storageEj]+0x12): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `__gnu_cxx::__normal_iterator<ei::spectral::processing::freq_peak_t*, std::vector<ei::spectral::processing::freq_peak_t, ei::EiAlloc<ei::spectral::processing::freq_peak_t> > >::difference_type __gnu_cxx::operator-<ei::spectral::processing::freq_peak_t*, std::vector<ei::spectral::processing::freq_peak_t, ei::EiAlloc<ei::spectral::processing::freq_peak_t> > >(__gnu_cxx::__normal_iterator<ei::spectral::processing::freq_peak_t*, std::vector<ei::spectral::processing::freq_peak_t, ei::EiAlloc<ei::spectral::processing::freq_peak_t> > > const&, __gnu_cxx::__normal_iterator<ei::spectral::processing::freq_peak_t*, std::vector<ei::spectral::processing::freq_peak_t, ei::EiAlloc<ei::spectral::processing::freq_peak_t> > > const&)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_iterator.h:1328:(.text._ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEE17_M_realloc_appendIJRKS3_EEEvDpOT_[_ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEE17_M_realloc_appendIJRKS3_EEEvDpOT_]+0x32): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::vector<ei::spectral::processing::freq_peak_t, ei::EiAlloc<ei::spectral::processing::freq_peak_t> >::_M_realloc_append<ei::spectral::processing::freq_peak_t const&>(ei::spectral::processing::freq_peak_t const&)::_Guard::~_Guard()':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/vector.tcc:614:(.text._ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEE17_M_realloc_appendIJRKS3_EEEvDpOT_[_ZNSt6vectorIN2ei8spectral10processing11freq_peak_tENS0_7EiAllocIS3_EEE17_M_realloc_appendIJRKS3_EEEvDpOT_]+0x7e): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::_Vector_base<float, ei::EiAlloc<float> >::_M_allocate(unsigned int)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_vector.h:380:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_default_appendEj[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_default_appendEj]+0x44): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::vector<float, ei::EiAlloc<float> >::_M_default_append(unsigned int)::_Guard::~_Guard()':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/vector.tcc:851:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_default_appendEj[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_default_appendEj]+0xb8): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `__gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > >::difference_type __gnu_cxx::operator-<float*, std::vector<float, ei::EiAlloc<float> > >(__gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > > const&, __gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > > const&)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_iterator.h:1328:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJfEEEvDpOT_[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJfEEEvDpOT_]+0x32): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::vector<float, ei::EiAlloc<float> >::_M_realloc_append<float>(float&&)::_Guard::~_Guard()':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/vector.tcc:614:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJfEEEvDpOT_[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJfEEEvDpOT_]+0x74): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `__gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > >::difference_type __gnu_cxx::operator-<float*, std::vector<float, ei::EiAlloc<float> > >(__gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > > const&, __gnu_cxx::__normal_iterator<float*, std::vector<float, ei::EiAlloc<float> > > const&)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/stl_iterator.h:1328:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJRKfEEEvDpOT_[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJRKfEEEvDpOT_]+0x32): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::vector<float, ei::EiAlloc<float> >::_M_realloc_append<float const&>(float const&)::_Guard::~_Guard()':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/vector.tcc:614:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJRKfEEEvDpOT_[_ZNSt6vectorIfN2ei7EiAllocIfEEE17_M_realloc_appendIJRKfEEEvDpOT_]+0x74): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<float>::allocate(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:53:(.text._ZNSt6vectorIfN2ei7EiAllocIfEEE19_M_range_initializeIPKfEEvT_S7_St20forward_iterator_tag[_ZNSt6vectorIfN2ei7EiAllocIfEEE19_M_range_initializeIPKfEEvT_S7_St20forward_iterator_tag]+0x28): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<int>::allocate(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:53:(.text._ZNSt6vectorIiN2ei7EiAllocIiEEE19_M_range_initializeIPKiEEvT_S7_St20forward_iterator_tag[_ZNSt6vectorIiN2ei7EiAllocIiEEE19_M_range_initializeIPKiEEvT_S7_St20forward_iterator_tag]+0x28): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::default_delete<ei::ei_matrix>::operator()(ei::ei_matrix*) const':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/feature.hpp:524:(.text._ZNKSt14default_deleteIN2ei9ei_matrixEEclEPS1_[_ZNKSt14default_deleteIN2ei9ei_matrixEEclEPS1_]+0x12): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `run_nn_inference(ei_impulse const*, ei_feature_t*, unsigned long, unsigned long*, unsigned long, ei_impulse_result_t*, void*, bool)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:216:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x34): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:218:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x3e): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:253:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x10c): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:260:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x11c): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:258:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x1a6): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:267:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x1b6): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:268:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x1f2): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:269:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x200): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:273:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x24a): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:273:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x25a): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:279:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x296): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:280:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x2a4): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:284:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x2ee): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:289:(.text._Z16run_nn_inferencePK10ei_impulseP12ei_feature_tmPmmP19ei_impulse_result_tPvb+0x30a): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::make_tracked_unique_ptr(void*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/inferencing_engines/tflite_eon.h:297:(.text._ZN2eiL23make_tracked_unique_ptrEPvj[_ZN2ei5numpy4rfftEPKfjPfjj]+0x10): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `void std::_Function_base::_Base_manager<void (*)(void*)>::_M_create<void (&)(void*)>(std::_Any_data&, void (&)(void*), std::integral_constant<bool, true>)':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/std_function.h:152:(.text._ZN2eiL23make_tracked_unique_ptrEPvj[_ZN2ei5numpy4rfftEPKfjPfjj]+0x26): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/std_function.h:152:(.text._ZN2eiL23make_tracked_unique_ptrEPvj[_ZN2ei5numpy4rfftEPKfjPfjj]+0x2a): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::numpy::rfft(float const*, unsigned int, float*, unsigned int, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:1335:(.text._ZN2ei5numpy4rfftEPKfjPfjj[_ZN2ei5numpy4rfftEPKfjPfjj]+0x50): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::numpy::welch_max_hold(float*, unsigned int, float*, unsigned int, unsigned int, unsigned int, bool)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy.hpp:1895:(.text._ZN2ei5numpy14welch_max_holdEPfjS1_jjjb[_ZN2ei5numpy14welch_max_holdEPfjS1_jjjb]+0x94): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei_feature_t::operator new[](unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:728:(.text.process_impulse+0x52): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:728:(.text.process_impulse+0x7e): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `process_impulse':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:313:(.text.process_impulse+0xbe): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:323:(.text.process_impulse+0xde): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:325:(.text.process_impulse+0xf8): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:338:(.text.process_impulse+0x10e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:343:(.text.process_impulse+0x124): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:345:(.text.process_impulse+0x15c): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:379:(.text.process_impulse+0x18e): undefined reference to `ei_run_impulse_check_canceled()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:334:(.text.process_impulse+0x1ea): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::operator new(unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:159:(.text.process_impulse+0x1fc): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `process_impulse':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:368:(.text.process_impulse+0x28e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:372:(.text.process_impulse+0x29e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:373:(.text.process_impulse+0x2cc): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:394:(.text.process_impulse+0x2e8): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `std::function<int (unsigned int, unsigned int, float*)>::~function()':
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/riscv32-esp-elf/include/c++/14.2.0/bits/std_function.h:334:(.text.process_impulse+0x2f8): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei_feature_t::operator delete[](void*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:732:(.text.process_impulse+0x326): undefined reference to `ei_read_timer_us()'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `process_impulse':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:436:(.text.process_impulse+0x37a): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/classifier/ei_run_classifier.h:441:(.text.process_impulse+0x392): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::EiAlloc<unsigned long>::deallocate(unsigned long*, unsigned int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/ei_alloc.h:67:(.text._ZNSt13_Bvector_baseIN2ei7EiAllocIbEEE13_M_deallocateEv[_ZNSt13_Bvector_baseIN2ei7EiAllocIbEEE13_M_deallocateEv]+0xc): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::feature::extract_spec_features(ei::ei_matrix*, ei::ei_matrix*, ei_dsp_config_spectral_analysis_t*, float, bool, bool)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/feature.hpp:449:(.text._ZN2ei8spectral7feature21extract_spec_featuresEPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tfbb[_ZN2ei8spectral7feature21extract_spec_featuresEPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tfbb]+0x310): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::wavelet::calculate_statistics(std::vector<float, ei::EiAlloc<float> > const&, std::vector<float, ei::EiAlloc<float> >&, float)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/wavelet.hpp:183:(.text._ZN2ei8spectral7wavelet20calculate_statisticsERKSt6vectorIfNS_7EiAllocIfEEERS5_f[_ZN2ei8spectral7wavelet20calculate_statisticsERKSt6vectorIfNS_7EiAllocIfEEERS5_f]+0xb6): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/wavelet.hpp:198:(.text._ZN2ei8spectral7wavelet16extract_featuresERSt6vectorIfNS_7EiAllocIfEEES6_[_ZN2ei8spectral7wavelet16extract_featuresERSt6vectorIfNS_7EiAllocIfEEES6_]+0x26): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral7feature37extract_spectral_analysis_features_v4EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf[_ZN2ei8spectral7feature37extract_spectral_analysis_features_v4EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf]+0xe0): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN2ei8spectral10processingL14find_fft_peaksEPNS_9ei_matrixES3_fft[_ZN2ei8spectral7feature17spectral_analysisEPNS_9ei_matrixES3_fNS0_8filter_tEfhthfS3_]+0x64): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj):C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/processing.hpp:269: more undefined references to `ei_calloc(unsigned int, unsigned int)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::spectral::feature::extract_spectral_analysis_features_v1(ei::ei_matrix*, ei::ei_matrix*, ei_dsp_config_spectral_analysis_t*, float)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/feature.hpp:212:(.text._ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf[_ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf]+0xba): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/feature.hpp:214:(.text._ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf[_ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf]+0xce): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/spectral/feature.hpp:305:(.text._ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf[_ZN2ei8spectral7feature37extract_spectral_analysis_features_v1EPNS_9ei_matrixES3_P33ei_dsp_config_spectral_analysis_tf]+0x1e8): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.cpp.obj): in function `ei::ei_matrix::ei_matrix(unsigned long, unsigned long, float*)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/numpy_types.h:107:(.text._ZN12_GLOBAL__N_134extract_spectral_analysis_featuresEPN2ei11ei_signal_tEPNS0_9ei_matrixEPvf+0x2c): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `(anonymous namespace)::GetEvalTensorImpl(TfLiteContext const*, int)':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:559:(.text._ZN12_GLOBAL__N_1L17GetEvalTensorImplEPK13TfLiteContexti+0x82): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `(anonymous namespace)::GetTensorImpl(TfLiteContext const*, int)':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:536:(.text._ZN12_GLOBAL__N_1L13GetTensorImplEPK13TfLiteContexti+0x96): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `(anonymous namespace)::AllocatePersistentBufferImpl(TfLiteContext*, unsigned int)':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:444:(.text._ZN12_GLOBAL__N_1L28AllocatePersistentBufferImplEP13TfLiteContextj+0x42): undefined reference to `ei_calloc(unsigned int, unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:437:(.text._ZN12_GLOBAL__N_1L28AllocatePersistentBufferImplEP13TfLiteContextj+0x82): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:446:(.text._ZN12_GLOBAL__N_1L28AllocatePersistentBufferImplEP13TfLiteContextj+0x98): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `(anonymous namespace)::RequestScratchBufferInArenaImpl(TfLiteContext*, unsigned int, int*)':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:476:(.text._ZN12_GLOBAL__N_1L31RequestScratchBufferInArenaImplEP13TfLiteContextjPi+0x5e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:486:(.text._ZN12_GLOBAL__N_1L31RequestScratchBufferInArenaImplEP13TfLiteContextjPi+0x74): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `tflite_learn_1168768_3_init(void* (*)(unsigned int, unsigned int))':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:606:(.text._Z27tflite_learn_1168768_3_initPFPvjjE+0x96): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj):C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:563: more undefined references to `ei_printf(char const*, ...)' follow
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(tflite_learn_1168768_3_compiled.cpp.obj): in function `tflite_learn_1168768_3_reset(void (*)(void*))':
+C:/esp/ecg_edge_impulse/tflite-model/tflite_learn_1168768_3_compiled.cpp:766:(.text._Z28tflite_learn_1168768_3_resetPFvPvE+0x2e): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(kiss_fftr.cpp.obj): in function `kiss_fftr_alloc':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fftr.cpp:28:(.text.kiss_fftr_alloc+0x9e): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fftr.cpp:28:(.text.kiss_fftr_alloc+0xac): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(kiss_fftr.cpp.obj): in function `kiss_fftr':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fftr.cpp:79:(.text.kiss_fftr+0x82): undefined reference to `ei_printf(char const*, ...)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(kiss_fft.cpp.obj): in function `kf_bfly_generic(kiss_fft_cpx*, unsigned int, kiss_fft_state*, int, int)':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp:205:(.text._ZL15kf_bfly_genericP12kiss_fft_cpxjP14kiss_fft_stateii+0x32): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp:228:(.text._ZL15kf_bfly_genericP12kiss_fft_cpxjP14kiss_fft_stateii+0x162): undefined reference to `ei_free(void*)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(kiss_fft.cpp.obj): in function `kiss_fft_alloc':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp:340:(.text.kiss_fft_alloc+0x4e): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(kiss_fft.cpp.obj): in function `kiss_fft_stride':
+C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp:381:(.text.kiss_fft_stride+0x3c): undefined reference to `ei_malloc(unsigned int)'
+C:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:/esp/ecg_edge_impulse/edge-impulse-sdk/dsp/kissfft/kiss_fft.cpp:383:(.text.kiss_fft_stride+0x68): undefined reference to `ei_free(void*)'
+collect2.exe: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.

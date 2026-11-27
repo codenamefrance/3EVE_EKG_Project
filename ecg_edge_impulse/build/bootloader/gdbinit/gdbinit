@@ -1,0 +1,2 @@
+source C:/esp/ecg_edge_impulse/build/bootloader/gdbinit/symbols
+source C:/esp/ecg_edge_impulse/build/bootloader/gdbinit/connect
