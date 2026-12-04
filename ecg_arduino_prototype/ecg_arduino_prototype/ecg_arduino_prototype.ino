@@ -16,8 +16,7 @@
 
 /* Includes ---------------------------------------------------------------- */
 #include <Recreating-Arrhythmia-classification_ECG_inferencing.h>
-
-static const float features[EI_CLASSIFIER_DSP_INPUT_FRAME_SIZE] = {0.0f};
+#include "ecg_test_data.h"
 
 /**
  * @brief      Copy raw feature data in out_ptr
